@@ -1,0 +1,92 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.vercel/
+
+# Hardhat
+fhevm-hardhat-template/artifacts/
+fhevm-hardhat-template/cache/
+fhevm-hardhat-template/typechain-types/
+fhevm-hardhat-template/types/
+fhevm-hardhat-template/deployments/localhost/
+fhevm-hardhat-template/deployments/sepolia/solcInputs/
+fhevm-hardhat-template/fhevmTemp/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.key
+*.pem
+!hardhat.config.ts
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.coverage
+*.lcov
+
+# Temporary files
+*.tmp
+.cache/
+temp/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mkv
+
+# Audio files
+*.mp3
+*.wav
+*.ogg
+*.flac
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Deployment artifacts (keep sepolia deployments, remove localhost)
+deployments/localhost/
+!deployments/sepolia/
+
+# Hardhat specific ignores
+.openzeppelin/
+.openzeppelin/unknown-*.json
+
+# Deployment specific
+deployments/sepolia/solcInputs/
